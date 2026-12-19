@@ -22,7 +22,7 @@
 ```
 .
 ├── docs/
-│   └── Отчёт_Telegram_client_verification.docx
+│   └── Отчет_о_проделанной_работе.docx
 ├── tools/
 │   └── frida/
 │       ├── anti-detection-and-pinning-bypass.js
@@ -31,7 +31,6 @@
 │   ├── strings-output.txt
 │   ├── otool-encryption-info.txt
 │   ├── installed-apps.txt
-│   ├── poc-errors.txt
 │   ├── sileo-sources.png
 │   ├── sileo-openssh.png
 │   ├── web-overview.png
@@ -41,10 +40,12 @@
 │   ├── web-upgrade-venus.png
 │   └── api-id-form-error.png
 └── poc/
-    └── README.md
+    ├── README.md
+    ├── poc_official.py
+    └── poc-errors.txt
 ```
 
-Снимки Sileo показывают подготовку стенда. Файлы web-* содержат общий список потоков и заголовки WebSocket Upgrade. Выдержки ошибок PoC находятся в [poc-errors.txt](evidence/poc-errors.txt).
+Снимки Sileo показывают подготовку стенда. Файлы web-* содержат общий список потоков и заголовки WebSocket Upgrade. Выдержки ошибок PoC находятся в [poc-errors.txt](poc/poc-errors.txt).
 
 ## Что НЕ включено в репозиторий
 
