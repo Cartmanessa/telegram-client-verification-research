@@ -1,0 +1,8 @@
+Источник: предоставленная сводка evidence/otool-encryption-info.txt.
+Фрагмент вывода otool для основного бинарника Telegram.
+
+cmd LC_ENCRYPTION_INFO_64
+cmdsize 24
+cryptoff 81920
+cryptsize 4096
+cryptid 0

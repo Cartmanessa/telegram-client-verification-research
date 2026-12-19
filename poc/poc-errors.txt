@@ -1,0 +1,14 @@
+1. Локальное создание клиента
+TypeError: TelegramBaseClient.__init__() got an unexpected keyword argument 'lang_pack'
+
+2. Запрос пароля 2FA
+FloodWaitError: A wait of 3600 seconds is required
+(caused by GetPasswordRequest)
+
+3. Последующие подключения
+FloodWaitError: A wait of 3600 seconds is required
+(caused by InvokeWithLayerRequest(InitConnectionRequest(GetConfigRequest)))
+
+4. Форма my.telegram.org
+«Слишком много попыток. Пожалуйста, попробуйте позже»
+См. api-id-form-error.png.

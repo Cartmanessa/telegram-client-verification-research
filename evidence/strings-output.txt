@@ -1,0 +1,15 @@
+Это запись прежних наблюдений. Исходные бинарники в пакет не включены.
+
+Статический поиск без учёта регистра:
+apnsSecret|official_app|DeviceCheck|AppAttest|invokeWith
+
+Telegram: 0 совпадений
+MtProtoKitFramework: , apnsSecret(%@, %@)
+TelegramCoreFramework: 0 совпадений
+
+Динамический журнал:
+Scan done, 901 modules scanned
+[HIT] MtProtoKitFramework | apnsSecret = 1
+
+В отдельном поиске точной строки invokeWithApnsSecret совпадений не отмечено.
+Шаблоны статического и динамического поиска различались.
